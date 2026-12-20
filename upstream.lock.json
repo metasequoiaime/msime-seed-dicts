@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "upstreams": {
+    "rime-ice-supplement": {
+      "repository": "https://github.com/iDvel/rime-ice.git",
+      "commit": "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6"
+    },
+    "SCOWL": {
+      "repository": "https://github.com/en-wl/wordlist.git",
+      "commit": "7e99edab8e32f9f9ea2b15f249ca8d4d67237410"
+    },
+    "libchewing-data": {
+      "repository": "https://github.com/chewing/libchewing-data.git",
+      "commit": "c44e81aef24b06f1509f19e1be54c99812d0c43f"
+    },
+    "McBopomofo": {
+      "repository": "https://github.com/openvanilla/McBopomofo.git",
+      "commit": "be6564acad6c4d3265c34a2e1a872d80f9db6068"
+    },
+    "mozc": {
+      "repository": "https://github.com/google/mozc.git",
+      "commit": "9fbd649bea4c5e99cd8ad5e487213b26a953a376"
+    },
+    "98wubi-tables": {
+      "repository": "https://github.com/yanhuacuo/98wubi-tables.git",
+      "commit": "6b8b6fb9d3c34e0d5e3b17211e1f1c100e7eb697"
+    },
+    "fcitx5-table-extra": {
+      "repository": "https://github.com/fcitx/fcitx5-table-extra.git",
+      "commit": "dbc7154a7f0b9fc04313160ae8066ed4d8cbc446"
+    },
+    "wubi06-rime": {
+      "repository": "https://github.com/byujiang/wubi06_rime.git",
+      "commit": "fc1cedbb21cde3ca160ce291888fa70697720ab3"
+    },
+    "rime-wubi86-jidian": {
+      "repository": "https://github.com/KyleBing/rime-wubi86-jidian.git",
+      "commit": "28f19e3affdabb37d11d38f457c7a08a4694b226"
+    }
+  },
+  "files": [
+    {
+      "path": "sources/english/rime-ice-en-supplement.txt",
+      "upstream": "rime-ice-supplement",
+      "size": 43178,
+      "sha256": "518b2cdb77ba38e6245def899682c76418780efa78adcd9906a9ae2ee800ca16"
+    },
+    {
+      "path": "sources/english/scowl-words.txt",
+      "upstream": "SCOWL",
+      "size": 491679,
+      "sha256": "14abbd44db14fe1fc41dae42551a7c089703756e5500b2dea92d944d1ff35728"
+    },
+    {
+      "path": "sources/japanese/LICENSE",
+      "upstream": "mozc",
+      "size": 5734,
+      "sha256": "44cdd923b91ea9199293abecc2762c70c87dbf1e581c027a94c416368d1a648c"
+    },
+    {
+      "path": "sources/japanese/README.txt",
+      "upstream": "mozc",
+      "size": 5750,
+      "sha256": "6b1de66bc6fa30e0b45dc45b8c8f6c57bd78aff923c261a3efffac8eb86f7bac"
+    },
+    {
+      "path": "sources/japanese/aux_dictionary.tsv",
+      "upstream": "mozc",
+      "size": 444,
+      "sha256": "8103d07c4eb18892282983299cbb20284a0f74bc596dda63831787b69aa7ce6c"
+    },
+    {
+      "path": "sources/japanese/connection_single_column.txt",
+      "upstream": "mozc",
+      "size": 36428642,
+      "sha256": "68823a1f6617372ccb89afdbcb334d7a0bcfa82c9c5dda03fc1f80f1cab5c48e"
+    },
+    {
+      "path": "sources/japanese/dictionary00.txt",
+      "upstream": "mozc",
+      "size": 7157174,
+      "sha256": "9e07ce292932c4fff327ed8cb06274c09acca556bd8bdf7c7ef1f6173eae3b61"
+    },
+    {
+      "path": "sources/japanese/dictionary01.txt",
+      "upstream": "mozc",
+      "size": 6428663,
+      "sha256": "836fd5fd8399510de0d8ef7b33be913cca6bbaee7b712cc8045fba03f4c75a89"
+    },
+    {
+      "path": "sources/japanese/dictionary02.txt",
+      "upstream": "mozc",
+      "size": 6480134,
+      "sha256": "93943858d0cfd092b849a78def6901eaf228177e1ac5663544e865a3a1e45a9e"
+    },
+    {
+      "path": "sources/japanese/dictionary03.txt",
+      "upstream": "mozc",
+      "size": 7434257,
+      "sha256": "cb9f1b0b4a7550d682d86244a021cd17e0b15366328819e69135b5f183a1a24b"
+    },
+    {
+      "path": "sources/japanese/dictionary04.txt",
+      "upstream": "mozc",
+      "size": 5399172,
+      "sha256": "9fdc4e3948d03463de13ab5782adffbc11dd06e934cb80138c5920029cd3d2f6"
+    },
+    {
+      "path": "sources/japanese/dictionary05.txt",
+      "upstream": "mozc",
+      "size": 5316454,
+      "sha256": "199e3b0f050b691823ae7ba943090d437f51af6436b27c5f3dc69cafa12000e4"
+    },
+    {
+      "path": "sources/japanese/dictionary06.txt",
+      "upstream": "mozc",
+      "size": 5373350,
+      "sha256": "b95b14f7770ae2a824bc8e9fad8b03c1bc45c504f93a36554b8b56daa0368d2a"
+    },
+    {
+      "path": "sources/japanese/dictionary07.txt",
+      "upstream": "mozc",
+      "size": 5315756,
+      "sha256": "7f53649b529d4c8c495d3a8dd9c4d489dfe7696080f7423107ff01331174be48"
+    },
+    {
+      "path": "sources/japanese/dictionary08.txt",
+      "upstream": "mozc",
+      "size": 4887114,
+      "sha256": "50a31bb5fc1646721b00be371a5695dffab1292bda143e1e59cc70cbbdd8643f"
+    },
+    {
+      "path": "sources/japanese/dictionary09.txt",
+      "upstream": "mozc",
+      "size": 6690572,
+      "sha256": "4e5fcd4cbfbf11395166a37b506f547fc54d20edc0884f5184ecd3fc705f0d9a"
+    },
+    {
+      "path": "sources/japanese/dictionary_filter.tsv",
+      "upstream": "mozc",
+      "size": 183,
+      "sha256": "802f2c76516bf1bbb30cd501cc343abf59aa179d3f98917297d961fb9921a2fb"
+    },
+    {
+      "path": "sources/japanese/id.def",
+      "upstream": "mozc",
+      "size": 151747,
+      "sha256": "07a05a268c3783b7e02b36e4aa591555a2dd19a1f3c93891576740761c154f2d"
+    },
+    {
+      "path": "sources/japanese/places.tsv",
+      "upstream": "mozc",
+      "size": 5446,
+      "sha256": "15cb5d42beb4a530f06599bc64e3a6e6cd11da61728fd0b81e618cef929c9d0e"
+    },
+    {
+      "path": "sources/japanese/words.tsv",
+      "upstream": "mozc",
+      "size": 32041,
+      "sha256": "e21b52a0bbb983906ee3a7767565087b950e5eb3f246c9a2f5431e643fd69ece"
+    },
+    {
+      "path": "sources/wubi/wubi86-jidian.txt",
+      "upstream": "rime-wubi86-jidian",
+      "size": 1319423,
+      "sha256": "852e74d042b919a3a8f5f3d8591c0ea0002240a539aa0f9aa2cff1b6d1d09c35"
+    },
+    {
+      "path": "sources/wubi/wubi98-fcitx.txt",
+      "upstream": "fcitx5-table-extra",
+      "size": 1318078,
+      "sha256": "608fff32eb69e46731e40c542ec39c8b3f12a62a243669d5a82196968eed7dd3"
+    },
+    {
+      "path": "sources/wubi/wubi98.txt",
+      "upstream": "98wubi-tables",
+      "size": 1988020,
+      "sha256": "1b5a4c22eddae08d8e0e6aa8f926f92d45d6cdaa591e5cee0e8aad29271da1cc"
+    },
+    {
+      "path": "sources/wubi/wubixsj-byujiang.txt",
+      "upstream": "wubi06-rime",
+      "size": 1421790,
+      "sha256": "0c668f59b13b6f201d479678883925957989156b69eeaec163870ace2b011875"
+    },
+    {
+      "path": "sources/zhuyin/mcbopomofo-supplement.txt",
+      "upstream": "McBopomofo",
+      "size": 1232220,
+      "sha256": "6f299a0bb4e5e1d80e6597ffb4ceb01b8ede19fe337126c743afdaa5ebe54ac0"
+    },
+    {
+      "path": "sources/zhuyin/phrase.occ",
+      "upstream": "McBopomofo",
+      "size": 1768276,
+      "sha256": "dcd11597090b2bef88fb385bdd567e235ccd916728c84b8d0d3f8069ccfc7b8d"
+    },
+    {
+      "path": "sources/zhuyin/tsi.csv",
+      "upstream": "libchewing-data",
+      "size": 5244487,
+      "sha256": "c889a1ac3ae1901b3f8f62748bc41b958f010bf995f7f88dbaf9e3494f341428"
+    },
+    {
+      "path": "sources/zhuyin/word.csv",
+      "upstream": "libchewing-data",
+      "size": 399905,
+      "sha256": "da55b8e599c1389bc486453554f3410cf9c621d0ffff0ce38855698d26b3892a"
+    }
+  ]
+}
