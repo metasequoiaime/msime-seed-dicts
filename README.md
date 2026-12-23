@@ -2,12 +2,15 @@
 
 水杉输入法 Windows 版（MSIME-Windows）本地词库构建所需的全部源数据，从 [metasequoiaime/msime-dictionary](https://github.com/metasequoiaime/msime-dictionary) 提交 `3e20ff0`（#156）逐字节迁出。拼音部分只用 `sources/pinyin-next/`，不再带 rime-ice、万象原表等旧拼音源。
 
-目录与 msime-dictionary 保持相同的相对路径，MSIME-Windows 的 `scripts/build-dictionary.py` 可以直接读取：
+目录与 msime-dictionary 保持相同的相对路径。把本仓克隆到 MSIME-Windows 的同级目录，MSIME-Windows 的 `scripts/build-dictionary.py`（以及调用它的 `installer/Invoke-LocalTest.ps1`、`installer/package-simplysign.ps1`、`scripts/prepare-package-inputs.ps1`）默认就读这里：
 
 ```sh
-python scripts/build-dictionary.py --dictionary ../msime-seed-dicts
-# 或设置环境变量 MSIME_DICTIONARY=../msime-seed-dicts
+git clone https://github.com/metasequoiaime/msime-seed-dicts.git ../msime-seed-dicts
+python scripts/build-dictionary.py                                 # 在 MSIME-Windows 里运行
+python scripts/build-dictionary.py --dictionary D:/msime-seed-dicts  # 或显式指定，也可设环境变量 MSIME_DICTIONARY
 ```
+
+MSIME-Windows 的 `scripts/generate-english-extras.py`（英文音标与短语）和 `scripts/check-symbol-rendering.py`（符号剔除表）也默认写回本仓。
 
 ## 内容
 
